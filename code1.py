@@ -1,1 +1,1 @@
-print('ゆうぽん')
+print('ゆうぽんpomm')
